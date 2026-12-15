@@ -1,9 +1,7 @@
-<!DOCTYPE html><html lang="en"><head>
-<meta charset="UTF-8">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#991b1b">
-<title>Christmas Songbook</title>
-<script src="https://cdn.tailwindcss.com"></script><style>
+<title>Christmas Songbook</title><script src="https://cdn.tailwindcss.com"></script><style>
     html {
         scroll-behavior: smooth;
         scroll-padding-top: 90px;
@@ -398,13 +396,10 @@
 </footer>
 
 <!-- BACK TO TOP BUTTON -->
-<button
-    id="backToTop"
+<button id="backToTop"
     onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
     class="hidden fixed bottom-5 right-5 bg-red-700 hover:bg-red-800 text-white w-12 h-12 rounded-full shadow-lg text-xl z-40"
-    aria-label="Back to top">
-    ↑
-</button>
+    aria-label="Back to top">↑</button>
 
 <script>
     const year = document.querySelector('.year').innerHTML = new Date().getFullYear();
